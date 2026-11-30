@@ -1,5 +1,5 @@
-<!-- 🔥 ANIMATED HEADER -->
-<h1 align="center">Hi 👋, I'm MASAD SHAID</h1>
+<!--  ANIMATED HEADER -->
+<h1 align="center">Hi , I'm MASAD SHAID</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;C+%7C+Linux+%7C+Web+Developer;Building+Projects+That+Matter;Always+Learning+🚀" />
@@ -7,15 +7,15 @@
 
 
 
-## 🚀 About Me
-- 🎓 Computer Science Student  
-- 💻 Passionate about **IT works, Web Development, Gaming**  
-- 🎯 Goal: **Become a legend**  
-- ⚡ I love building real-world projects
+##  About Me
+-  Computer Science Student  
+-  Passionate about **IT works, Web Development, Gaming**  
+-  Goal: **Become a legend**  
+-  I love building real-world projects
 - if you know you know
 
 
-## ⚡ My Tech stacks 
+##  My Tech stacks 
 
 <p align="center">
 
@@ -66,25 +66,25 @@
 </p>
 
 
-## 🛡️ My Domains
+##  My Domains
 
 <table align="center">
 <tr>
-<td align="center"><b>💻 Web & Mobile Dev</b><br/>Full-stack apps & UI</td>
-<td align="center"><b>🎨 Design</b><br/>UI/UX & Branding</td>
-<td align="center"><b>🔐 Cybersecurity</b><br/>Pentesting basics</td>
+<td align="center"><b> Web & Mobile Dev</b><br/>Full-stack apps & UI</td>
+<td align="center"><b> Design</b><br/>UI/UX & Branding</td>
+<td align="center"><b> Cybersecurity</b><br/>Pentesting basics</td>
 </tr>
 
 <tr>
-<td align="center"><b>🤖 AI & Data</b><br/>ML & analysis</td>
-<td align="center"><b>🌐 Networks</b><br/>Systems & infra</td>
-<td align="center"><b>📚 Learning</b><br/>Always improving</td>
+<td align="center"><b> AI & Data</b><br/>ML & analysis</td>
+<td align="center"><b> Networks</b><br/>Systems & infra</td>
+<td align="center"><b> Learning</b><br/>Always improving</td>
 </tr>
 </table>
 
 
 
-## 📊 GitHub Stats
+##  GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=SHAID10&show_icons=true&theme=tokyonight"/>
   <br/>
@@ -93,7 +93,7 @@
 
 
 
-## 🔗 Connect With Me
+##  Connect With Me
 
 <p align="center">
 <a href="mailto:shaidmasad@gmail.com">
@@ -132,7 +132,7 @@
 
 
 
-##  😁 Want to know more about me ?
+##   Want to know more about me ?
 
 [CHECK out my portfolio](https://masadportfolio.vercel.app/)
 
@@ -140,6 +140,6 @@
 
 ---
 
-## ⚡ Fun Fact
+##  Fun Fact
 I use Linux daily 🐧, love programming 💻 and Gaming
 
